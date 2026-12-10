@@ -9,6 +9,7 @@ repository = "https://github.com/jedisct1/rust-aes-keywrap"
 categories = ["algorithms", "cryptography", "no-std", "wasm"]
 license = "MIT"
 readme = "README.md"
+include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [dependencies]
 aes = "0.9.3"
