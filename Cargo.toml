@@ -1,6 +1,6 @@
 [package]
 name = "aes-keywrap"
-version = "0.9.1"
+version = "0.9.2"
 authors = ["Frank Denis <github@pureftpd.org>"]
 edition = "2018"
 description = "AES key wrapping and unwrapping with AES-KW (RFC 3394) and AES-KWP (RFC 5649) for encrypting secret keys"
